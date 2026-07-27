@@ -15,7 +15,7 @@ namespace OopDemo
 
         public void Sleep()
         {
-            Console.WriteLine(Name + " is sleeping... Zzz");
+            Console.WriteLine(Name + " is sleeping");
         }
     }
 }

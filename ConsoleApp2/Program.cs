@@ -9,8 +9,8 @@ namespace OopDemo
         {
             List<IAnimal> pets = new List<IAnimal>
             {
-                new Dog("Buddy"),
-                new Cat("Whiskers")
+                new Dog("Dog1"),
+                new Cat("Cat1")
             };
 
             foreach (IAnimal pet in pets)

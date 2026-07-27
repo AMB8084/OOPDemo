@@ -8,7 +8,7 @@ namespace OopDemo
 
         public override void MakeSound()
         {
-            Console.WriteLine(Name + " says: Woof! Woof!");
+            Console.WriteLine(Name + " says Woof Woof");
         }
     }
 }
